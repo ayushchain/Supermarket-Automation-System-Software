@@ -17,7 +17,7 @@ changes
 
 ### Dependencies
 
-* Node modules to be installed in local repo is available in package.json file
+* The Node modules to be installed in the local repository are listed in the package.json file
 * Runs on both Windows and Mac OS
 
 ### Installing
@@ -37,7 +37,7 @@ nodemon index.js
 
 ## Help
 
-Any advise for common problems or issues.
+Advice for common problems or issues.
 ```
 In case the data.json file crashes during file modification, there is a backup.json kept in the data folder. Copy the JSON content to data.json
 
@@ -62,7 +62,7 @@ I was a core contributor to SmartBazaar and worked on both the application featu
 
 * 0.2
     * Various bug fixes and optimizations
-    * See [commit change]() or See [release history]()
+    * See the commit history for details
 * 0.1
     * Initial Release
 
